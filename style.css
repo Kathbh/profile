@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe&display=swap');
+
+body {
+  font-family: 'Alumni Sans Pinstripe', sans-serif;
+  background-color:#cbdfbd;
+  color: #633b57;
+  font-weight: 200;
+  margin: 0;
+  padding: 40px;
+}
+
+.img-circle {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+h1{
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+h2{
+  font-size: 32px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+p{
+  width: 60%;
+  margin: 0 auto 10px;
+  line-height: 1.6;
+  font-size: 30px;
+}
+
+a{
+  display: inline-block;
+  background-color: #633b57;
+  color: #cbdfbd;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 10px;
+  font-size: 22px;
+  transition: 0.2s ease;
+}
+
+a:hover {
+  background-color: #4d2d40;
+}
+
+.list-inline {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 20px;
+}
+
+li a {
+  background: none;
+  color: #633b57;
+  font-size: 24px;
+  padding: 0;
+}
+
+  li a:hover {
+    color: #4d2d40;
+  }
+
+  i {
+    margin-right: 8px;
+  }
+
+  .container {
+    width: 700px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 960px) {
+     .container {
+      width: 600px;
+    }
+  }
+  @media (max-width: 720px) {
+     .container
+     { width: 400px;
+    }
+  }
+  @media (max-width: 540px) {
+    .container {
+      width: 300px;
+    }
+    p { width: 90%;
+      font-size: 20px;
+    }
+    .img-circle {
+      width: 140px;
+      height: 140px;
+    }
+    h1 {
+      font-size: 36px;
+    }
+    h2 {
+      font-size: 26px;
+    }
+  }
